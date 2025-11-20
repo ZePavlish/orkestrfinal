@@ -1,11 +1,11 @@
-# Sentiment API on Kubernetes (Demo Project)
+# Sentiment Analysis Service on Kubernetes
 
-Простое Java/Spring Boot приложение для анализа тональности текста,
-контейнеризованное в Docker и развёрнутое в Kubernetes (Minikube) с мониторингом через Prometheus + Grafana.
+Приложение для анализа тональности текста, разработанное на Java с использованием Spring Boot
+Приложение упаковано в Docker-контейнер и развернуто в Kubernetes-кластере с системой мониторинга на базе Prometheus и Grafana.
 Ответ строится не на if/else, а на компактной логистической модели (см. `src/main/resources/model/sentiment-model.json`),
 которая загружается сервисом при старте и возвращает вероятностную оценку.
 
-## Локальный запуск без Kubernetes
+## Запуск без Kubernetes (Локально)
 
 ```bash
 mvn spring-boot:run
